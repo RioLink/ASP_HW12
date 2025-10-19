@@ -1,8 +1,14 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Головна";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<h2>Ласкаво просимо до практичних завдань!</h2>
+
+<p>Виберіть одну з опцій нижче:</p>
+
+<ul>
+    <li><a href="@Url.Action("Register", "Account")">Форма реєстрації користувача</a></li>
+    <li><a href="@Url.Action("Add", "Product")">Додавання товару в магазин</a></li>
+    <li><a href="@Url.Action("Send", "Contact")">Контактна форма</a></li>
+    <li><a href="@Url.Action("Register", "Event")">Реєстрація учасника події</a></li>
+</ul>

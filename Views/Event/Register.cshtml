@@ -1,0 +1,32 @@
+﻿@model ASP_HW12.Models.EventRegistration
+
+<h2>Реєстрація учасника події</h2>
+
+@using (Html.BeginForm())
+{
+    <div class="form-group">
+        <label for="FirstName">Ім’я</label>
+        @Html.TextBoxFor(m => m.FirstName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.FirstName)
+    </div>
+
+    <div class="form-group">
+        <label for="LastName">Прізвище</label>
+        @Html.TextBoxFor(m => m.LastName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.LastName)
+    </div>
+
+    <div class="form-group">
+        <label for="Age">Вік</label>
+        @Html.TextBoxFor(m => m.Age, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.Age)
+    </div>
+
+    <div class="form-group">
+        <label for="Email">Email</label>
+        @Html.TextBoxFor(m => m.Email, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.Email)
+    </div>
+
+    <button type="submit" class="btn btn-primary">Зареєструватися</button>
+}
